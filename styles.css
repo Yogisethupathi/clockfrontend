@@ -1,0 +1,20 @@
+body{
+    background-color: black;
+}
+#clockcontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+}
+#clock{
+    color: beige;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 6rem;
+}
+
+#date{
+    color: beige;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 6rem;
+}
